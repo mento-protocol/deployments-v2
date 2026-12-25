@@ -1,7 +1,11 @@
 name: CI
 
+# A branch gets CI from its pull request, so push runs only on main; both
+# events on one commit ran every job twice. Run a branch without a pull request
+# by hand: gh workflow run test.yml --ref <branch>
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
