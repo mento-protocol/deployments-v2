@@ -31,7 +31,7 @@ jobs:
         with:
           submodules: recursive
         env:
-          # Clone sibling submodules in parallel. There are 76 nested ones, and
+          # Clone sibling submodules in parallel. There are about 100, and
           # git clones them one at a time by default.
           GIT_CONFIG_COUNT: 1
           GIT_CONFIG_KEY_0: submodule.fetchJobs
